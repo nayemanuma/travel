@@ -1,0 +1,303 @@
+
+.header{
+    background-image: url(../images/deecore.png);
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: contain;
+    size: 80%;
+}
+.navbar {
+    padding: 37px 0;
+    align-items: center;
+}
+    
+.manu ul li {
+    /* padding-top: 15px; */
+    margin: 0 26px;
+    color: black;
+ }
+ .t_text {
+   padding-top: 30px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 19px;
+    text-transform: uppercase;
+    color: #DF6951;
+
+ }
+ .plane-img-1 {
+    position: absolute;
+    top: -22px;
+    right: -272px;
+    width: 138px;
+}
+.plane-img-2 {
+    position: absolute;
+    bottom: 10px;
+    top: 6px;
+    left: 1113px;
+    width: 138px;
+    z-index: -1;
+}
+.btn_f {
+    background-color: #F1A501;
+    width: 170;
+height: 60;
+color: white;
+opacity: 1;
+top: 692px;
+left: 148px;
+border-radius: 10px;
+
+}
+
+/* Play Demo button styles - circle red, text black */
+
+
+.play-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #DF6951;
+    color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+}
+.play-demo-text {
+    font-size: 1rem;
+    color: #686D77;
+    font-weight: 600;
+}
+
+/* Service Section Styles */
+.services {
+    position: relative;
+    background: transparent;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.service-category {
+    display: block;
+    font-size: 0.95rem;
+    color: #686D77;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.service-title {
+    font-family: Poppins, sans-serif;
+    font-weight: 700;
+    font-size: 2.3rem;
+    color: #181E4B;
+    margin-bottom: 40px;
+}
+.service-card {
+    background: transparent;
+    border-radius: 18px;
+    box-shadow: none;
+    padding: 32px 20px 24px 20px;
+    min-height: 270px;
+    position: relative;
+    z-index: 2;
+    transition: box-shadow 0.2s;
+}
+.service-card:hover {
+    box-shadow: 0 12px 40px rgba(187, 177, 176, 0.15);
+}
+.service-card-main {
+    background: #fff;
+    box-shadow: 0 8px 32px rgba(89, 86, 232, 0.07);
+}
+.service-card-main .service-card-corner {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 48px;
+    height: 48px;
+    background: #DF6951;
+    border-bottom-left-radius: 18px;
+    z-index: 3;
+    content: "";
+    display: block;
+}
+.service-icon-bg {
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 48px;
+    height: 36px;
+    background: #FFF1DA;
+    border-radius: 10px;
+    z-index: 1;
+}
+.service-img {
+    position: relative;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    z-index: 2;
+    margin-bottom: 18px;
+}
+.service-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #181E4B;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.service-desc {
+    font-size: 0.95rem;
+    color: #686D77;
+}
+.service-decor {
+     left: 1130px;
+    position: absolute;
+    width: 100px;
+    
+}
+.service-rect {
+    position: absolute;
+    left: 352px;
+    top: 401px;
+    opacity: 1;
+    border-top-left-radius: 26px;
+    border-bottom-right-radius: 10px;
+}
+
+/* Destinations Section */
+.destinations {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.destination-category {
+    display: block;
+    font-size: 0.95rem;
+    color: #686D77;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.destination-title {
+    font-family: Poppins, sans-serif;
+    font-weight: 700;
+    font-size: 2.3rem;
+    color: #181E4B;
+    margin-bottom: 40px;
+}
+.destination-card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(89, 86, 232, 0.07);
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+.destination-img {
+        width: 100%;
+    height: 218px;
+}
+.destination-info {
+    background: #fff;
+}
+.destination-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #181E4B;
+}
+.destination-price {
+    font-size: 1rem;
+    color: #686D77;
+    font-weight: 500;
+}
+.destination-days {
+    font-size: 0.95rem;
+    color: #686D77;
+}
+.country{
+    margin-left: 127px;
+    width: 75%;
+}
+.dt_img {
+    top: 1594px;
+    left: 1030px;
+    position: absolute;
+    width: 7%;
+    height: 28%;
+    z-index: -1;
+}
+.tr_p1 {
+     margin-left: 139px;
+    font-family: Poppins;
+    font-size: 13px;  
+}
+.tr_p2 {
+      margin-left: 139px;
+    font-family: Volkhov;
+    font-weight: 700;
+    font-size: 41px;
+}
+.icon-box {
+    margin-top: 30px;
+    margin-left: 139px;
+    position: relative;
+    width: 92px;
+    height: 41px;
+    border-radius: 11px;
+    background-color: #F0BB1F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-img {
+  width: 22px;
+  height: 22px;
+}
+.icn_t{
+     margin-top: px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 16px;
+    color: #5E6282;
+
+}
+.icn_p{
+     width: 327;
+    top: 2644px;
+    left: 254px;
+    color: #5E6282;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0%;
+
+}
+.icon-box2 {
+    margin-top: 30px;
+    margin-left: 139px;
+    position: relative;
+    width: 74px;
+    height: 41px;
+    border-radius: 11px;
+    background-color: #F15A2B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon-box3{
+    margin-top: 30px;
+    margin-left: 139px;
+    position: relative;
+    width: 83px;
+    height: 41px;
+    border-radius: 11px;
+    background-color: #006380;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
